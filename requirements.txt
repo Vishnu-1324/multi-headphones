@@ -1,0 +1,4 @@
+soundcard>=0.4.4
+numpy
+customtkinter
+pillow
